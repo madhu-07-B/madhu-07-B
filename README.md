@@ -1,21 +1,31 @@
 <!-- HEADER BANNER -->
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=0,2,8,16,24,30&height=260&section=header&text=B%20Madhu%20Sudhan&fontSize=68&fontColor=ffffff&fontAlignY=48&desc=Data%20Science%20%7C%20Gen%20AI%20%7C%20Python&descSize=20&descAlignY=68&animation=fadeIn&stroke=0ea5e9&strokeWidth=2"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=0,2,8,16,24,30&height=260&section=header&text=B%20Madhu%20Sudhan&fontSize=68&fontColor=ffffff&fontAlignY=48&desc=Data%20Science%20%7C%20Gen%20AI&descSize=20&descAlignY=68&animation=fadeIn&stroke=0ea5e9&strokeWidth=2"/>
 </div>
 
 <!-- ANIMATED TYPING -->
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=18&duration=2500&pause=600&color=0EA5E9&background=FF000000&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=90&lines=⚡+3rd+Year+B.Tech+CSE+(AI+%26+Data+Science)+Student;📊+Transforming+Raw+Data+into+Powerful+Insights;🤖+Exploring+Generative+AI+%7C+Learning+Every+Day;🚀+Python+•+Pandas+•+EDA+•+SQL+•+Web+Scraping" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=18&duration=2500&pause=600&color=0EA5E9&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=90&lines=%E2%9A%A1+3rd+Year+B.Tech+CSE+(AI+%26+Data+Science)+Student;%F0%9F%93%8A+Transforming+Raw+Data+into+Powerful+Insights;%F0%9F%A4%96+Exploring+Generative+AI+%7C+Learning+Every+Day;alt="Typing SVG" />
 </div>
 
 <br/>
 
+
+
+
+
+
 <!-- SOCIAL BADGES -->
+
+
+
+
+
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/b-madhusudan-)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhu398576@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/maa_dhuu_07)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/maa_dhuu_07_?igsh=MTRkOGNrbTM5dHJpNg==)
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/madhu-07-B)
 
 <img src="https://komarev.com/ghpvc/?username=madhu-07-B&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" />
@@ -31,7 +41,7 @@
 </div>
 
 <!-- ABOUT + STATS SIDE BY SIDE -->
-<img align="right" width="42%" src="https://github-readme-stats.vercel.app/api?username=madhu-07-B&show_icons=true&hide_border=true&title_color=0ea5e9&icon_color=38bdf8&text_color=c9d1d9&bg_color=0D1117&ring_color=0ea5e9"/>
+<img align="right" width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=madhu-07-B&theme=tokyonight"/>
 
 ### 🧑‍💻 &nbsp;`whoami`
 
@@ -102,9 +112,25 @@ $ cat about_madhu.yaml
 
 <div align="center">
 
+
+<table>
+<tr>
+<td align="center" width="100%">
+<h3>🕷️ Web Scraping Project</h3>
+<p>Python-powered scraper that extracts, cleans and structures real-world data from websites.<br/>Built with BeautifulSoup + Pandas — clean pipeline with data export & preprocessing baked in.</p>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/BeautifulSoup-4-3776AB?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data%20Extraction-%E2%9C%94-0ea5e9?style=flat-square"/>
+</p>
 <a href="https://github.com/madhu-07-B/web-scrapping-">
-<img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=madhu-07-B&repo=web-scrapping-&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0ea5e9&icon_color=38bdf8&text_color=c9d1d9" />
+<img src="https://img.shields.io/badge/%E2%86%92%20View%20on%20GitHub-161b22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</td>
+</tr>
+</table>
+
 
 </div>
 
@@ -200,46 +226,19 @@ $ cat about_madhu.yaml
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhu-07-B&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0ea5e9&text_color=c9d1d9&langs_count=6"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhu-07-B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0ea5e9&text_color=c9d1d9&langs_count=8&cache_seconds=1800"/>
 &nbsp;
 <img width="48%" src="https://streak-stats.demolab.com?user=madhu-07-B&theme=tokyonight&hide_border=true&background=0D1117&ring=0ea5e9&fire=38bdf8&currStreakLabel=0ea5e9&sideLabels=c9d1d9&dates=8b8b8b&currStreakNum=ffffff&stroke=0D1117&sideNums=0ea5e9"/>
 
 <br/>
 
-<img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=madhu-07-B&bg_color=0D1117&color=0ea5e9&line=38bdf8&point=ffffff&area_color=0ea5e9&area=true&hide_border=true&custom_title=📊%20Madhu's%20Contribution%20Graph&title_color=0ea5e9"/>
+<img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=madhu-07-B&bg_color=0D1117&color=0ea5e9&line=38bdf8&point=ffffff&area_color=0ea5e9&area=true&hide_border=true&custom_title=Madhu%27s%20Contribution%20Graph&title_color=0ea5e9"/>
 
 </div>
 
 <!-- MATRIX DIVIDER -->
 <div align="center">
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
-
-<!-- TROPHIES -->
-### 🏆 &nbsp;Trophies
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=madhu-07-B&theme=darkhub&no-frame=true&no-bg=true&margin-w=15&margin-h=15&row=1&column=6)
-
-</div>
-
-<!-- MATRIX DIVIDER -->
-<div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-</div>
-
-<!-- SNAKE -->
-### 🐍 &nbsp;Watch My Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/madhu-07-B/madhu-07-B/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/madhu-07-B/madhu-07-B/output/github-snake.svg"/>
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/madhu-07-B/madhu-07-B/output/github-snake-dark.svg" width="100%"/>
-</picture>
-
 </div>
 
 <!-- MATRIX DIVIDER -->
@@ -258,7 +257,7 @@ $ cat about_madhu.yaml
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/b-madhusudan-)
 [![Gmail](https://img.shields.io/badge/Gmail-Mail_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhu398576@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/maa_dhuu_07)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/maa_dhuu_07_?igsh=MTRkOGNrbTM5dHJpNg==)
 
 <br/>
 
