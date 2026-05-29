@@ -57,7 +57,7 @@ $ cat about_madhu.yaml
 🔥 passion  :
    ├── 📊 Data Science & EDA
    ├── 🤖 Generative AI
-   └── 🕷️  Web Scraping & Automation
+
 
 ⚡ skills   : Python · Pandas · SQL · Excel
               NumPy · Matplotlib · EDA
