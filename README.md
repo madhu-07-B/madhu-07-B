@@ -5,24 +5,15 @@
 
 <!-- ANIMATED TYPING -->
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=18&duration=2500&pause=600&color=0EA5E9&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=90&lines=%E2%9A%A1+3rd+Year+B.Tech+CSE+(AI+%26+Data+Science)+Student;%F0%9F%93%8A+Transforming+Raw+Data+into+Powerful+Insights;%F0%9F%A4%96+Exploring+Generative+AI+%7C+Learning+Every+Day;alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=18&duration=2500&pause=600&color=0EA5E9&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=90&lines=%E2%9A%A1+3rd+Year+B.Tech+CSE+(AI+%26+Data+Science)+Student;%F0%9F%93%8A+Transforming+Raw+Data+into+Powerful+Insights;%F0%9F%A4%96+Exploring+Generative+AI+%7C+Learning+Every+Day" alt="Typing SVG" />
 </div>
 
 <br/>
 
-
-
-
-
-
 <!-- SOCIAL BADGES -->
-
-
-
-
-
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-%2300C4CC.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-1023474206293.asia-southeast1.run.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/b-madhusudan-)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhu398576@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/maa_dhuu_07_?igsh=MTRkOGNrbTM5dHJpNg==)
@@ -53,11 +44,12 @@ $ cat about_madhu.yaml
 🎓 degree   : B.Tech CSE — AI & Data Science
 📅 year     : 3rd Year
 📍 location : Andhra Pradesh, India 🇮🇳
+🌐 portfolio: https://developer-portfolio-1023474206293.asia-southeast1.run.app
 
 🔥 passion  :
    ├── 📊 Data Science & EDA
    ├── 🤖 Generative AI
-
+   └── 🕷️  Web Scraping & Automation
 
 ⚡ skills   : Python · Pandas · SQL · Excel
               NumPy · Matplotlib · EDA
@@ -255,6 +247,7 @@ $ cat about_madhu.yaml
 
 ### 🤝 &nbsp;Let's Connect & Build Something Amazing!
 
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Now-00C4CC?style=for-the-badge&logo=vercel&logoColor=white)](https://developer-portfolio-1023474206293.asia-southeast1.run.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/b-madhusudan-)
 [![Gmail](https://img.shields.io/badge/Gmail-Mail_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhu398576@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/maa_dhuu_07_?igsh=MTRkOGNrbTM5dHJpNg==)
